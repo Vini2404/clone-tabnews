@@ -27,8 +27,16 @@ function Flor() {
       />
 
       {/* Folhas */}
-      <path d="M152 300 C 190 270, 230 280, 245 260 C 230 310, 190 320, 152 310 Z" fill="#4caf50" className="folha folha-dir" />
-      <path d="M148 350 C 110 320, 70 330, 55 310 C 70 360, 110 370, 148 360 Z" fill="#43a047" className="folha folha-esq" />
+      <path
+        d="M152 300 C 190 270, 230 280, 245 260 C 230 310, 190 320, 152 310 Z"
+        fill="#4caf50"
+        className="folha folha-dir"
+      />
+      <path
+        d="M148 350 C 110 320, 70 330, 55 310 C 70 360, 110 370, 148 360 Z"
+        fill="#43a047"
+        className="folha folha-esq"
+      />
 
       {/* Pétalas */}
       <g className="petalas">
@@ -49,7 +57,9 @@ function Flor() {
 
       {/* Miolo */}
       <circle cx="150" cy="170" r="32" fill="url(#gradMiolo)" />
-      <text x="150" y="182" textAnchor="middle" fontSize="30">❤</text>
+      <text x="150" y="182" textAnchor="middle" fontSize="30">
+        ❤
+      </text>
     </svg>
   );
 }

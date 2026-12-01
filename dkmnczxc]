@@ -1,0 +1,46 @@
+[33mcommit acaeace577561a568339aff45ad7579b97ecd29b[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmain[m[33m)[m
+Author: Vini2404 <130102584+Vini2404@users.noreply.github.com>
+Date:   Tue Nov 24 19:46:18 2026 +0000
+
+    gadiciona pagina inicial
+
+ pages/index.js | 6 [32m++++++[m
+ 1 file changed, 6 insertions(+)
+
+[33mcommit 86993fc217565b3abc8ec2e4517f93aee4e94338[m
+Author: Vini2404 <130102584+Vini2404@users.noreply.github.com>
+Date:   Tue Nov 24 19:44:39 2026 +0000
+
+    adicione os arquivos de manifesto
+
+ package-lock.json | 457 [32m++++++++++++++++++++++++++++++++++++[m
+ package.json      |  16 [32m++[m
+ 2 files changed, 473 insertions(+)
+
+[33mcommit 02957cac77d76702f833e9dcb498026854d2dbb7[m
+Author: Vini2404 <130102584+Vini2404@users.noreply.github.com>
+Date:   Tue Nov 24 19:33:30 2026 +0000
+
+    adicionar arquivo .nvmrc
+
+ .gitignore | 1 [32m+[m
+ .nvmrc     | 1 [32m+[m
+ 2 files changed, 2 insertions(+)
+
+[33mcommit c84633562fd30129288f25703c7d498629faeb77[m
+Author: Vini2404 <130102584+Vini2404@users.noreply.github.com>
+Date:   Fri Oct 30 20:32:45 2026 +0000
+
+    adicionar o arquivo .gitignore
+
+ .gitignore | 1 [32m+[m
+ 1 file changed, 1 insertion(+)
+
+[33mcommit 27baaec2ea553501711bc931912aebc4062165cd[m
+Author: Vini2404 <130102584+Vini2404@users.noreply.github.com>
+Date:   Mon Oct 26 11:51:22 2026 -0300
+
+    Initial commit
+
+ README.md | 2 [32m++[m
+ 1 file changed, 2 insertions(+)
